@@ -57,12 +57,12 @@ footer{background:radial-gradient(50% 60% at 50% 20%,rgba(255,255,255,.7),rgba(2
 <style>.notyet{margin-top:12px;font-size:15px;font-weight:700}
 .xbox p{margin:10px 0 0;font-size:15px}#x-live{margin:12px 0 0;font-size:15px;font-weight:700}#foundline:empty{display:none}#foundline{font-weight:700}#foundline a{color:inherit}
 .minebtns{display:flex;flex-wrap:wrap;gap:8px}
-#biz{background:var(--night);color:#fff;padding:clamp(56px,7vw,104px) 0}#biz .eyebrow{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:var(--sun)}
-#biz h2{margin-top:10px;max-width:15em;text-wrap:balance}#biz .lead{color:#d9d3ea;max-width:36em;margin-top:16px}
-.kit{list-style:none;margin:clamp(28px,3.4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
-.kit li{border-radius:clamp(24px,2.4vw,34px);background:#1d1238;padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;align-items:flex-start}.kit svg{color:var(--sun)}
-.kit h3{font-size:clamp(21px,1.7vw,25px);line-height:1.12;margin-top:16px;text-wrap:balance}.kit p{font-size:16px;color:#d9d3ea;margin-top:10px}.kit .quiet{margin-top:auto;padding-top:10px;color:var(--sun)}
-.bizgo{margin-top:clamp(28px,3vw,44px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}.bizgo .quiet{display:inline-flex;align-items:center;color:#fff}
+.kithead{margin-top:clamp(40px,5vw,72px);font-size:clamp(28px,3vw,40px)}
+.kit{list-style:none;margin:clamp(20px,2.4vw,32px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.kit li{border-radius:clamp(26px,2.6vw,38px);background:#fff;padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;align-items:center;box-shadow:0 10px 30px rgba(21,10,46,.08)}
+.kit .badge{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--b),#fff 45%),var(--b) 70%);box-shadow:0 8px 16px color-mix(in srgb,var(--b),transparent 55%)}.kit svg{width:40px;height:40px;color:var(--ink)}
+.kit h3{font-size:clamp(21px,1.7vw,25px);line-height:1.12;margin-top:16px;text-wrap:balance}.kit p{font-size:16px;margin-top:10px}.kit .quiet{margin-top:auto;padding-top:6px}
+.bizgo{margin-top:clamp(28px,3.4vw,48px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center}.bizgo .quiet{display:inline-flex;align-items:center}
 .kitname{font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px}
 @media(max-width:1000px){.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kit{grid-template-columns:minmax(0,1fr)}}
 .plug{margin-top:20px;border-radius:36px;background:#fff;padding:clamp(24px,3vw,40px);display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}.plug h3{font-size:clamp(24px,2.4vw,32px)}.plug p{margin-top:8px;max-width:34em}.plug .go{border:0;font-family:inherit;cursor:pointer}
@@ -77,9 +77,9 @@ footer{background:radial-gradient(50% 60% at 50% 20%,rgba(255,255,255,.7),rgba(2
 #connect pre{margin:10px 0 0;background:#150a2e;color:#e9e4f7;border-radius:16px;padding:14px;font:13px/1.5 ui-monospace,Menlo,monospace;overflow:auto;white-space:pre}.c-foot{font-size:15px;margin-top:20px!important}
 @media(max-width:520px){#connect .m-row{flex-direction:column}}</style>
 <style>
-#why.quad{grid-template-columns:repeat(3,minmax(0,1fr));padding-block:clamp(12px,1.6vw,22px)}
-.quad .half{border-radius:clamp(26px,2.6vw,38px);padding:16px 20px 28px}.quad .half h2{font-size:clamp(24px,2vw,30px);line-height:1.08}.quad .half p{font-size:16px;margin-top:10px}.quad .half .art{max-width:340px}
-@media(max-width:860px){#why.quad{grid-template-columns:minmax(0,1fr)}.quad .half .art{max-width:240px}}@media(max-width:560px){#why.quad{grid-template-columns:minmax(0,1fr)}.quad .half .art{max-width:240px}}
+.quad{display:grid;gap:clamp(12px,1.6vw,22px);grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(28px,3.6vw,52px)}
+.quad .half{border-radius:clamp(26px,2.6vw,38px);padding:16px 20px 28px}.quad .half h3{font-size:clamp(24px,2vw,30px);line-height:1.08;text-wrap:balance}.quad .half p{font-size:16px;margin-top:10px}.quad .half .art{max-width:340px}
+@media(max-width:860px){.quad{grid-template-columns:minmax(0,1fr)}.quad .half .art{max-width:240px}}
 .two{display:grid;grid-template-columns:minmax(0,1fr);max-width:860px;margin-inline:auto}.two .card p{max-width:none}
 .card{border-radius:clamp(28px,3vw,44px);padding:clamp(20px,2.6vw,36px);display:flex;flex-direction:column;justify-content:center}.card h3{font-size:clamp(24px,2.4vw,34px);line-height:1.08;text-wrap:balance}.card p{margin-top:12px;max-width:30em}
 .steps3{background:linear-gradient(#e9f7ff,#cdeeff)}.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}.row3 .shot{margin:0;border-radius:22px}
@@ -153,7 +153,7 @@ h1{font-size:clamp(44px,6vw,76px)}
 </div></section>
 
 <style>
-#why{display:grid;gap:clamp(12px,1.6vw,22px);background:#fff;padding:0 clamp(12px,1.6vw,22px)}
+#why{background:linear-gradient(#e9f7ff,#c4ebff);padding:clamp(56px,7vw,104px) 0;text-align:center}#why>.in>h2{max-width:14em;margin-inline:auto;text-wrap:balance}#why .lead{max-width:32em;margin:16px auto 0;font-size:clamp(18px,1.8vw,21px)}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
 .half{border-radius:clamp(32px,4vw,56px);padding:clamp(20px,2.4vw,36px) clamp(22px,3.4vw,56px) clamp(32px,3.6vw,54px);text-align:center;overflow:hidden;background:radial-gradient(58% 46% at 50% 34%,rgba(255,255,255,.66),rgba(255,255,255,0)),linear-gradient(color-mix(in srgb,var(--b),#fff 14%),var(--b) 62%)}
 .half h2{font-size:clamp(32px,3.7vw,54px);line-height:1.02;margin-top:4px;text-wrap:balance}.half p{margin:14px auto 0;max-width:29em;font-size:clamp(17px,1.4vw,20px);text-wrap:pretty}
@@ -237,7 +237,19 @@ h1{font-size:clamp(44px,6vw,76px)}
 <p id="s-say" role="alert"></p><button class="quiet" id="s-close" type="button">Not now</button></dialog>
 </section>
 
-<section id="why" class="quad" aria-label="What an Amo does"><div class="half"style="--b:#ffd21f"><div class="art" role="img" aria-label="A printed Amo beside a phone that changes from a menu to a sale to brunch"><img src="art/pr0.webp" width="858" height="702" alt="" class="cyc c0" loading="lazy"><img src="art/pr1.webp" width="858" height="702" alt="" class="cyc c1" loading="lazy"><img src="art/pr2.webp" width="858" height="702" alt="" class="cyc c2" loading="lazy"></div><h2>Print it once. Change it forever.</h2><p>Menu on Monday, sale on Friday. The Amo on your window stays put, and you change where it goes. You can undo it or turn it off.</p></div><div class="half"style="--b:#ffa63d"><div class="art"><img src="art/day.webp" width="1200" height="1000" alt="One Amo between two phones: a lunch menu under a sun and a dinner menu under a moon" class="one" loading="lazy"></div><h2>Lunch at noon. Dinner at night.</h2><p>One Amo can open different pages at different times. You set the hours, and it switches by itself.</p></div><div class="half"style="--b:#ff8fb8"><div class="art"><img src="art/bars.webp" width="936" height="702" alt="Lasers as a bar chart of scans through the week, and a robot that isn’t counted" class="one" loading="lazy"></div><h2>See which ones get scanned.</h2><p>Each Amo keeps its own count, for this week and in all. So you can tell if the truck beats the window. It counts scans, not names.</p><button id="see-report" type="button">See an example report</button></div></section>
+<section id="why"><div class="in">
+<h2>Turn your windows, trucks and receipts into customers</h2>
+<p class="lead">Put one Amo on everything you print. It brings people in, brings them back, and tells you what’s working.</p>
+<div class="quad"><div class="half"style="--b:#ffd21f"><div class="art" role="img" aria-label="A printed Amo beside a phone that changes from a menu to a sale to brunch"><img src="art/pr0.webp" width="858" height="702" alt="" class="cyc c0" loading="lazy"><img src="art/pr1.webp" width="858" height="702" alt="" class="cyc c1" loading="lazy"><img src="art/pr2.webp" width="858" height="702" alt="" class="cyc c2" loading="lazy"></div><h3>Print it once. Change it forever.</h3><p>Menu on Monday, sale on Friday. The Amo on your window stays put, and you change where it goes. You can undo it or turn it off.</p></div><div class="half"style="--b:#ffa63d"><div class="art"><img src="art/day.webp" width="1200" height="1000" alt="One Amo between two phones: a lunch menu under a sun and a dinner menu under a moon" class="one" loading="lazy"></div><h3>Lunch at noon. Dinner at night.</h3><p>One Amo can open different pages at different times. You set the hours, and it switches by itself.</p></div><div class="half"style="--b:#ff8fb8"><div class="art"><img src="art/bars.webp" width="936" height="702" alt="Lasers as a bar chart of scans through the week, and a robot that isn’t counted" class="one" loading="lazy"></div><h3>See which ones get scanned.</h3><p>Each Amo keeps its own count, for this week and in all. So you can tell if the truck beats the window. It counts scans, not names.</p><button id="see-report" type="button">See an example report</button></div></div>
+<h3 class="kithead">Paid plans add a marketing kit</h3>
+<ul class="kit">
+<li style="--b:#ffd21f"><span class="badge"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="18" r="7"/><circle cx="34" cy="21" r="5"/><path d="M4 41c1-8 6-12 13-12s12 4 13 12M31 31c6-.5 11 3 12 9"/></svg></span><h3>Customers bring their friends</h3><p>Put an offer on your Amo, like “Bring a friend, you both get 10% off”. Each new person it brings is counted, and your laser glows brighter.</p></li>
+<li style="--b:#ffa63d"><span class="badge"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36M12 42V26M22 42V14M32 42V22M42 42V8"/></svg></span><h3>Know which sign is working</h3><p>See scans by day, by hour and by Amo. Put one on the truck and one in the window, and stop guessing which one pays.</p></li>
+<li style="--b:#ff8fb8"><span class="badge"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 28a9 9 0 0 0 13 0l7-7a9 9 0 0 0-13-13l-3 3M28 20a9 9 0 0 0-13 0l-7 7a9 9 0 0 0 13 13l3-3"/></svg></span><h3>One short link with your name</h3><p>The same Amo works in a bio, an email or an ad. Change where it goes any time. Nothing gets reprinted.</p></li>
+<li style="--b:#5cc3ff"><span class="badge"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6v10M30 6v10M12 16h24v8a12 12 0 0 1-24 0zM24 36v8"/></svg></span><h3>Plugs into your CRM</h3><p>Zapier, Make or your CRM hears about every scan, tagged with your own campaign name. It can make Amos for you too.</p><button class="quiet" id="see-connect" type="button">See how it connects</button></li>
+</ul>
+<div class="bizgo"><a class="go" href="#make">Make your first Amo free</a><a class="quiet" href="#pricing">See the plans</a></div>
+</div></section>
 
 <style>
 #more{background:#fff;padding:clamp(56px,7vw,96px) 0}#more h2{text-align:center}
@@ -334,19 +346,6 @@ dialog #s-say{margin:12px 0 0;font-weight:700;color:#8a0030}dialog #s-say:empty{
 .keep h3{font-size:clamp(28px,3vw,38px)}.keep p+p{margin-top:12px}
 @media(max-width:760px){.plans,.keep{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="biz"><div class="in">
-<p class="eyebrow">For your business</p>
-<h2>Turn your windows, trucks and receipts into customers</h2>
-<p class="lead">One Amo on everything you print. Paid plans add a marketing kit that brings people back, brings their friends, and tells the tools you already use.</p>
-<ul class="kit">
-<li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="18" r="7"/><circle cx="34" cy="21" r="5"/><path d="M4 41c1-8 6-12 13-12s12 4 13 12M31 31c6-.5 11 3 12 9"/></svg><h3>Customers bring their friends</h3><p>Put an offer on your Amo, like “Bring a friend, you both get 10% off”. Each new person it brings is counted, and your laser glows brighter.</p></li>
-<li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36M12 42V26M22 42V14M32 42V22M42 42V8"/></svg><h3>Know which sign is working</h3><p>See scans by day, by hour and by Amo. Put one on the truck and one in the window, and stop guessing which one pays.</p></li>
-<li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 28a9 9 0 0 0 13 0l7-7a9 9 0 0 0-13-13l-3 3M28 20a9 9 0 0 0-13 0l-7 7a9 9 0 0 0 13 13l3-3"/></svg><h3>One short link with your name</h3><p>The same Amo works in a bio, an email or an ad. Change where it goes any time. Nothing gets reprinted.</p></li>
-<li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6v10M30 6v10M12 16h24v8a12 12 0 0 1-24 0zM24 36v8"/></svg><h3>Plugs into your CRM</h3><p>Zapier, Make or your CRM hears about every scan, tagged with your own campaign name. It can make Amos for you too.</p><button class="quiet" id="see-connect" type="button">See how it connects</button></li>
-</ul>
-<div class="bizgo"><a class="go sun" href="#make">Make your first Amo free</a><a class="quiet" href="#pricing">See the plans</a></div>
-</div></section>
-
 <section id="pricing"><div class="in">
 <h2>Start free</h2>
 <p class="lead">These are our planned launch prices. Nothing is for sale yet.</p>
